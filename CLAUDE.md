@@ -22,3 +22,11 @@ should see there, instead of only mentioning them in chat. This repo is `justing
   address, no line continuations, nothing chained with `&&` or `;`.
 - Sessions can update or finish only items they created; Justin's tasks are read-only and nothing
   can be deleted.
+
+## Sky events for the Weather Desk
+`tools/sky_events.py` lists the Moon and planets worth showing in two windows a day (evening = sunset to
+midnight, morning = 4 AM to sunrise; `find_highlights(..., window=...)`) for the next 10 days in Columbus.
+`.github/workflows/sky-events.yml` runs it daily and force-pushes `sky_events.json` as a single commit to
+the orphan `sky-data` branch (never main, which would redeploy the app). The Weather Desk
+(justingehrts/project-manager) reads it from raw.githubusercontent.com and checks its cloud forecast for
+each window; keep the JSON fields (`windows[].date/window/start/end/objects[].name/time/direction/az/alt`) stable.
