@@ -7,6 +7,10 @@ An object is listed when, at some time that day (15-minute steps, local time):
   - for a planet, it is clearly visible by the app's own twilight/extinction model
     (the same opacity rule that draws it).
 Each object's best time is when it stands highest among its visible times.
+
+`window` limits the search to the "evening" (local noon to midnight, so sunset to
+midnight once the Sun rule applies) or the "morning" (4 AM to noon, so 4 AM to
+sunrise). The Weather Desk's sky-watching ideas use these (tools/sky_events.py).
 """
 from dataclasses import dataclass
 from datetime import datetime, time, timedelta
@@ -58,9 +62,13 @@ def _local_grid(day, zone_name):
     return [(base + timedelta(minutes=STEP_MINUTES * i)) for i in range(steps)], zone
 
 
+WINDOW_HOURS = {"evening": (12, 24), "morning": (4, 12)}
+
+
 def find_highlights(ts, eph, lat, lon, day, zone_name, turbidity,
-                    temperature_c=10.0, pressure_mbar=1010.0):
-    """Highlights for `day` at (lat, lon), Moon first then planets brightest first."""
+                    temperature_c=10.0, pressure_mbar=1010.0, window=None):
+    """Highlights for `day` at (lat, lon), Moon first then planets brightest first.
+    `window`: None for the whole day, or a key of WINDOW_HOURS."""
     naive_times, zone = _local_grid(day, zone_name)
     utc = [t.replace(tzinfo=zone).astimezone(ZoneInfo("UTC")) for t in naive_times]
     t = ts.from_datetimes(utc)
@@ -77,6 +85,9 @@ def find_highlights(ts, eph, lat, lon, day, zone_name, turbidity,
     found = []
 
     dark_enough = sun_alt <= MAX_SUN_ALTITUDE_DEG
+    if window:
+        h0, h1 = WINDOW_HOURS[window]
+        dark_enough &= np.array([h0 <= t.hour < h1 for t in naive_times])
 
     # Moon: any time the sky is dark enough and the Moon is high enough.
     _, moon_alt, moon_az = altaz(eph["moon"])

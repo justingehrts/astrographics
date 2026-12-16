@@ -1,0 +1,33 @@
+# Publishes sky_events.json (Moon and planets worth showing in the evening and morning
+# windows, next 10 days, Columbus) to the orphan `sky-data` branch for the Weather Desk.
+# It never commits to main, so it never redeploys the Streamlit app. The branch is
+# rebuilt as a single commit each run, so it doesn't grow.
+name: Sky events for the Weather Desk
+on:
+  schedule:
+    - cron: "17 9 * * *"   # about 4-5 AM in Columbus; GitHub often starts scheduled runs late
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: sky-events
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install skyfield numpy
+      - run: python tools/sky_events.py --out "$RUNNER_TEMP/sky_events.json"
+      - name: Publish to the sky-data branch
+        run: |
+          cd "$RUNNER_TEMP"
+          mkdir pub && cd pub
+          git init -q -b sky-data
+          cp ../sky_events.json .
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" add sky_events.json
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -q -m "Sky events $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" sky-data
