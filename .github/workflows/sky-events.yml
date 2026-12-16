@@ -20,7 +20,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - run: pip install skyfield numpy
+      - run: pip install skyfield numpy pandas requests
       - run: python tools/sky_events.py --out "$RUNNER_TEMP/sky_events.json"
       - name: Publish to the sky-data branch
         run: |
