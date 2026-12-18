@@ -1,0 +1,862 @@
+{
+ "place": "Columbus, OH",
+ "lat": 39.96,
+ "lon": -83.0,
+ "tz": "America/New_York",
+ "generated": "2026-12-18T15:48:13+00:00",
+ "windows": [
+  {
+   "date": "2026-12-18",
+   "window": "evening",
+   "start": "2026-12-18T17:08-05:00",
+   "end": "2026-12-19T00:00-05:00",
+   "objects": [
+    {
+     "name": "Moon",
+     "detail": "68% lit, waxing",
+     "time": "19:45",
+     "direction": "S",
+     "az": 181,
+     "alt": 61,
+     "magnitude": null
+    },
+    {
+     "name": "Jupiter",
+     "detail": "",
+     "time": "23:45",
+     "direction": "E",
+     "az": 90,
+     "alt": 21,
+     "magnitude": -2.3
+    },
+    {
+     "name": "Mars",
+     "detail": "",
+     "time": "23:45",
+     "direction": "E",
+     "az": 85,
+     "alt": 12,
+     "magnitude": 0.1
+    },
+    {
+     "name": "Saturn",
+     "detail": "",
+     "time": "19:15",
+     "direction": "S",
+     "az": 180,
+     "alt": 51,
+     "magnitude": 0.7
+    }
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "window": "morning",
+   "start": "2026-12-18T04:00-05:00",
+   "end": "2026-12-18T07:48-05:00",
+   "objects": [
+    {
+     "name": "Venus",
+     "detail": "",
+     "time": "07:30",
+     "direction": "SSE",
+     "az": 148,
+     "alt": 32,
+     "magnitude": -4.7
+    },
+    {
+     "name": "Jupiter",
+     "detail": "",
+     "time": "04:45",
+     "direction": "S",
+     "az": 182,
+     "alt": 63,
+     "magnitude": -2.3
+    },
+    {
+     "name": "Mars",
+     "detail": "",
+     "time": "05:30",
+     "direction": "S",
+     "az": 183,
+     "alt": 61,
+     "magnitude": 0.1
+    }
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "window": "evening",
+   "start": "2026-12-19T17:09-05:00",
+   "end": "2026-12-20T00:00-05:00",
+   "objects": [
+    {
+     "name": "Moon",
+     "detail": "78% lit, waxing",
+     "time": "20:30",
+     "direction": "S",
+     "az": 178,
+     "alt": 67,
+     "magnitude": null
+    },
+    {
+     "name": "Jupiter",
+     "detail": "",
+     "time": "23:45",
+     "direction": "E",
+     "az": 91,
+     "alt": 22,
+     "magnitude": -2.3
+    },
+    {
+     "name": "Mars",
+     "detail": "",
+     "time": "23:45",
+     "direction": "E",
+     "az": 85,
+     "alt": 12,
+     "magnitude": 0.1
+    },
+    {
+     "name": "Saturn",
+     "detail": "",
+     "time": "19:15",
+     "direction": "S",
+     "az": 182,
+     "alt": 51,
+     "magnitude": 0.7
+    }
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "window": "morning",
+   "start": "2026-12-19T04:00-05:00",
+   "end": "2026-12-19T07:49-05:00",
+   "objects": [
+    {
+     "name": "Venus",
+     "detail": "",
+     "time": "07:30",
+     "direction": "SSE",
+     "az": 148,
+     "alt": 32,
+     "magnitude": -4.7
+    },
+    {
+     "name": "Jupiter",
+     "detail": "",
+     "time": "04:45",
+     "direction": "S",
+     "az": 184,
+     "alt": 63,
+     "magnitude": -2.3
+    },
+    {
+     "name": "Mars",
+     "detail": "",
+     "time": "05:15",
+     "direction": "S",
+     "az": 177,
+     "alt": 61,
+     "magnitude": 0.1
+    }
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "window": "evening",
+   "start": "2026-12-20T17:09-05:00",
+   "end": "2026-12-21T00:00-05:00",
+   "objects": [
+    {
+     "name": "Moon",
+     "detail": "87% lit, waxing",
+     "time": "21:30",
+     "direction": "S",
+     "az": 181,
+     "alt": 72,
+     "magnitude": null
+    },
+    {
+     "name": "Jupiter",
+     "detail": "",
+     "time": "23:45",
+     "direction": "E",
+     "az": 91,
+     "alt": 23,
+     "magnitude": -2.3
+    },
+    {
+     "name": "Mars",
+     "detail": "",
+     "time": "23:45",
+     "direction": "E",
+     "az": 86,
+     "alt": 13,
+     "magnitude": 0.1
+    },
+    {
+     "name": "Saturn",
+     "detail": "",
+     "time": "19:00",
+     "direction": "S",
+     "az": 177,
+     "alt": 51,
+     "magnitude": 0.7
+    }
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "window": "morning",
+   "start": "2026-12-20T04:00-05:00",
+   "end": "2026-12-20T07:49-05:00",
+   "objects": [
+    {
+     "name": "Venus",
+     "detail": "",
+     "time": "07:30",
+     "direction": "SSE",
+     "az": 148,
+     "alt": 32,
+     "magnitude": -4.7
+    },
+    {
+     "name": "Jupiter",
+     "detail": "",
+     "time": "04:30",
+     "direction": "S",
+     "az": 178,
+     "alt": 63,
+     "magnitude": -2.3
+    },
+    {
+     "name": "Mars",
+     "detail": "",
+     "time": "05:15",
+     "direction": "S",
+     "az": 178,
+     "alt": 61,
+     "magnitude": 0.1
+    }
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "window": "evening",
+   "start": "2026-12-21T17:10-05:00",
+   "end": "2026-12-22T00:00-05:00",
+   "objects": [
+    {
+     "name": "Moon",
+     "detail": "94% lit, waxing",
+     "time": "22:30",
+     "direction": "S",
+     "az": 181,
+     "alt": 75,
+     "magnitude": null
+    },
+    {
+     "name": "Jupiter",
+     "detail": "",
+     "time": "23:45",
+     "direction": "E",
+     "az": 92,
+     "alt": 24,
+     "magnitude": -2.3
+    },
+    {
+     "name": "Mars",
+     "detail": "",
+     "time": "23:45",
+     "direction": "E",
+     "az": 86,
+     "alt": 13,
+     "magnitude": 0.1
+    },
+    {
+     "name": "Saturn",
+     "detail": "",
+     "time": "19:00",
+     "direction": "S",
+     "az": 179,
+     "alt": 51,
+     "magnitude": 0.7
+    }
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "window": "morning",
+   "start": "2026-12-21T04:00-05:00",
+   "end": "2026-12-21T07:50-05:00",
+   "objects": [
+    {
+     "name": "Moon",
+     "detail": "90% lit, waxing",
+     "time": "04:00",
+     "direction": "WNW",
+     "az": 291,
+     "alt": 11,
+     "magnitude": null
+    },
+    {
+     "name": "Venus",
+     "detail": "",
+     "time": "07:30",
+     "direction": "SSE",
+     "az": 148,
+     "alt": 31,
+     "magnitude": -4.7
+    },
+    {
+     "name": "Jupiter",
+     "detail": "",
+     "time": "04:30",
+     "direction": "S",
+     "az": 180,
+     "alt": 63,
+     "magnitude": -2.3
+    },
+    {
+     "name": "Mars",
+     "detail": "",
+     "time": "05:15",
+     "direction": "S",
+     "az": 180,
+     "alt": 61,
+     "magnitude": 0.1
+    }
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "window": "evening",
+   "start": "2026-12-22T17:10-05:00",
+   "end": "2026-12-23T00:00-05:00",
+   "objects": [
+    {
+     "name": "Moon",
+     "detail": "99% lit, waxing",
+     "time": "23:30",
+     "direction": "S",
+     "az": 175,
+     "alt": 77,
+     "magnitude": null
+    },
+    {
+     "name": "Jupiter",
+     "detail": "",
+     "time": "23:45",
+     "direction": "E",
+     "az": 93,
+     "alt": 24,
+     "magnitude": -2.4
+    },
+    {
+     "name": "Mars",
+     "detail": "",
+     "time": "23:45",
+     "direction": "E",
+     "az": 87,
+     "alt": 14,
+     "magnitude": 0.1
+    },
+    {
+     "name": "Saturn",
+     "detail": "",
+     "time": "19:00",
+     "direction": "S",
+     "az": 180,
+     "alt": 51,
+     "magnitude": 0.7
+    }
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "window": "morning",
+   "start": "2026-12-22T04:00-05:00",
+   "end": "2026-12-22T07:50-05:00",
+   "objects": [
+    {
+     "name": "Moon",
+     "detail": "96% lit, waxing",
+     "time": "04:00",
+     "direction": "WNW",
+     "az": 285,
+     "alt": 24,
+     "magnitude": null
+    },
+    {
+     "name": "Venus",
+     "detail": "",
+     "time": "07:30",
+     "direction": "SSE",
+     "az": 149,
+     "alt": 31,
+     "magnitude": -4.7
+    },
+    {
+     "name": "Jupiter",
+     "detail": "",
+     "time": "04:30",
+     "direction": "S",
+     "az": 182,
+     "alt": 63,
+     "magnitude": -2.3
+    },
+    {
+     "name": "Mars",
+     "detail": "",
+     "time": "05:15",
+     "direction": "S",
+     "az": 181,
+     "alt": 61,
+     "magnitude": 0.1
+    }
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "window": "evening",
+   "start": "2026-12-23T17:11-05:00",
+   "end": "2026-12-24T00:00-05:00",
+   "objects": [
+    {
+     "name": "Moon",
+     "detail": "100% lit, waning",
+     "time": "23:45",
+     "direction": "SE",
+     "az": 134,
+     "alt": 72,
+     "magnitude": null
+    },
+    {
+     "name": "Jupiter",
+     "detail": "",
+     "time": "23:45",
+     "direction": "E",
+     "az": 93,
+     "alt": 25,
+     "magnitude": -2.4
+    },
+    {
+     "name": "Mars",
+     "detail": "",
+     "time": "23:45",
+     "direction": "E",
+     "az": 87,
+     "alt": 14,
+     "magnitude": 0.0
+    },
+    {
+     "name": "Saturn",
+     "detail": "",
+     "time": "19:00",
+     "direction": "S",
+     "az": 182,
+     "alt": 51,
+     "magnitude": 0.7
+    }
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "window": "morning",
+   "start": "2026-12-23T04:00-05:00",
+   "end": "2026-12-23T07:51-05:00",
+   "objects": [
+    {
+     "name": "Moon",
+     "detail": "99% lit, waxing",
+     "time": "04:00",
+     "direction": "W",
+     "az": 277,
+     "alt": 36,
+     "magnitude": null
+    },
+    {
+     "name": "Venus",
+     "detail": "",
+     "time": "07:30",
+     "direction": "SSE",
+     "az": 149,
+     "alt": 31,
+     "magnitude": -4.7
+    },
+    {
+     "name": "Jupiter",
+     "detail": "",
+     "time": "04:15",
+     "direction": "S",
+     "az": 176,
+     "alt": 63,
+     "magnitude": -2.4
+    },
+    {
+     "name": "Mars",
+     "detail": "",
+     "time": "05:15",
+     "direction": "S",
+     "az": 183,
+     "alt": 61,
+     "magnitude": 0.0
+    }
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "window": "evening",
+   "start": "2026-12-24T17:11-05:00",
+   "end": "2026-12-25T00:00-05:00",
+   "objects": [
+    {
+     "name": "Moon",
+     "detail": "98% lit, waning",
+     "time": "23:45",
+     "direction": "ESE",
+     "az": 113,
+     "alt": 60,
+     "magnitude": null
+    },
+    {
+     "name": "Jupiter",
+     "detail": "",
+     "time": "23:45",
+     "direction": "E",
+     "az": 94,
+     "alt": 26,
+     "magnitude": -2.4
+    },
+    {
+     "name": "Mars",
+     "detail": "",
+     "time": "23:45",
+     "direction": "E",
+     "az": 88,
+     "alt": 15,
+     "magnitude": 0.0
+    },
+    {
+     "name": "Saturn",
+     "detail": "",
+     "time": "18:45",
+     "direction": "S",
+     "az": 177,
+     "alt": 51,
+     "magnitude": 0.7
+    }
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "window": "morning",
+   "start": "2026-12-24T04:00-05:00",
+   "end": "2026-12-24T07:51-05:00",
+   "objects": [
+    {
+     "name": "Moon",
+     "detail": "100% lit, waning",
+     "time": "04:00",
+     "direction": "W",
+     "az": 266,
+     "alt": 48,
+     "magnitude": null
+    },
+    {
+     "name": "Venus",
+     "detail": "",
+     "time": "07:30",
+     "direction": "SSE",
+     "az": 149,
+     "alt": 31,
+     "magnitude": -4.7
+    },
+    {
+     "name": "Jupiter",
+     "detail": "",
+     "time": "04:15",
+     "direction": "S",
+     "az": 179,
+     "alt": 63,
+     "magnitude": -2.4
+    },
+    {
+     "name": "Mars",
+     "detail": "",
+     "time": "05:00",
+     "direction": "S",
+     "az": 177,
+     "alt": 61,
+     "magnitude": 0.0
+    }
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "window": "evening",
+   "start": "2026-12-25T17:12-05:00",
+   "end": "2026-12-26T00:00-05:00",
+   "objects": [
+    {
+     "name": "Moon",
+     "detail": "93% lit, waning",
+     "time": "23:45",
+     "direction": "ESE",
+     "az": 104,
+     "alt": 47,
+     "magnitude": null
+    },
+    {
+     "name": "Jupiter",
+     "detail": "",
+     "time": "23:45",
+     "direction": "E",
+     "az": 95,
+     "alt": 27,
+     "magnitude": -2.4
+    },
+    {
+     "name": "Mars",
+     "detail": "",
+     "time": "23:45",
+     "direction": "E",
+     "az": 89,
+     "alt": 16,
+     "magnitude": -0.0
+    },
+    {
+     "name": "Saturn",
+     "detail": "",
+     "time": "18:45",
+     "direction": "S",
+     "az": 179,
+     "alt": 51,
+     "magnitude": 0.7
+    }
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "window": "morning",
+   "start": "2026-12-25T04:00-05:00",
+   "end": "2026-12-25T07:51-05:00",
+   "objects": [
+    {
+     "name": "Moon",
+     "detail": "97% lit, waning",
+     "time": "04:00",
+     "direction": "WSW",
+     "az": 248,
+     "alt": 59,
+     "magnitude": null
+    },
+    {
+     "name": "Venus",
+     "detail": "",
+     "time": "07:30",
+     "direction": "SSE",
+     "az": 149,
+     "alt": 31,
+     "magnitude": -4.7
+    },
+    {
+     "name": "Jupiter",
+     "detail": "",
+     "time": "04:15",
+     "direction": "S",
+     "az": 181,
+     "alt": 63,
+     "magnitude": -2.4
+    },
+    {
+     "name": "Mars",
+     "detail": "",
+     "time": "05:00",
+     "direction": "S",
+     "az": 179,
+     "alt": 61,
+     "magnitude": 0.0
+    }
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "window": "evening",
+   "start": "2026-12-26T17:13-05:00",
+   "end": "2026-12-27T00:00-05:00",
+   "objects": [
+    {
+     "name": "Moon",
+     "detail": "86% lit, waning",
+     "time": "23:45",
+     "direction": "E",
+     "az": 99,
+     "alt": 33,
+     "magnitude": null
+    },
+    {
+     "name": "Jupiter",
+     "detail": "",
+     "time": "23:45",
+     "direction": "E",
+     "az": 95,
+     "alt": 27,
+     "magnitude": -2.4
+    },
+    {
+     "name": "Mars",
+     "detail": "",
+     "time": "23:45",
+     "direction": "E",
+     "az": 89,
+     "alt": 16,
+     "magnitude": -0.0
+    },
+    {
+     "name": "Saturn",
+     "detail": "",
+     "time": "18:45",
+     "direction": "S",
+     "az": 180,
+     "alt": 51,
+     "magnitude": 0.7
+    }
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "window": "morning",
+   "start": "2026-12-26T04:00-05:00",
+   "end": "2026-12-26T07:52-05:00",
+   "objects": [
+    {
+     "name": "Moon",
+     "detail": "92% lit, waning",
+     "time": "04:00",
+     "direction": "SW",
+     "az": 220,
+     "alt": 65,
+     "magnitude": null
+    },
+    {
+     "name": "Venus",
+     "detail": "",
+     "time": "07:30",
+     "direction": "SSE",
+     "az": 149,
+     "alt": 30,
+     "magnitude": -4.6
+    },
+    {
+     "name": "Jupiter",
+     "detail": "",
+     "time": "04:15",
+     "direction": "S",
+     "az": 183,
+     "alt": 63,
+     "magnitude": -2.4
+    },
+    {
+     "name": "Mars",
+     "detail": "",
+     "time": "05:00",
+     "direction": "S",
+     "az": 180,
+     "alt": 61,
+     "magnitude": -0.0
+    }
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "window": "evening",
+   "start": "2026-12-27T17:13-05:00",
+   "end": "2026-12-28T00:00-05:00",
+   "objects": [
+    {
+     "name": "Moon",
+     "detail": "77% lit, waning",
+     "time": "23:45",
+     "direction": "E",
+     "az": 96,
+     "alt": 20,
+     "magnitude": null
+    },
+    {
+     "name": "Jupiter",
+     "detail": "",
+     "time": "23:45",
+     "direction": "E",
+     "az": 96,
+     "alt": 28,
+     "magnitude": -2.4
+    },
+    {
+     "name": "Mars",
+     "detail": "",
+     "time": "23:45",
+     "direction": "E",
+     "az": 90,
+     "alt": 17,
+     "magnitude": -0.1
+    },
+    {
+     "name": "Saturn",
+     "detail": "",
+     "time": "18:45",
+     "direction": "S",
+     "az": 182,
+     "alt": 51,
+     "magnitude": 0.7
+    }
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "window": "morning",
+   "start": "2026-12-27T04:00-05:00",
+   "end": "2026-12-27T07:52-05:00",
+   "objects": [
+    {
+     "name": "Moon",
+     "detail": "84% lit, waning",
+     "time": "04:00",
+     "direction": "S",
+     "az": 188,
+     "alt": 64,
+     "magnitude": null
+    },
+    {
+     "name": "Venus",
+     "detail": "",
+     "time": "07:30",
+     "direction": "SSE",
+     "az": 149,
+     "alt": 30,
+     "magnitude": -4.6
+    },
+    {
+     "name": "Jupiter",
+     "detail": "",
+     "time": "04:00",
+     "direction": "S",
+     "az": 177,
+     "alt": 63,
+     "magnitude": -2.4
+    },
+    {
+     "name": "Mars",
+     "detail": "",
+     "time": "05:00",
+     "direction": "S",
+     "az": 182,
+     "alt": 61,
+     "magnitude": -0.0
+    }
+   ]
+  }
+ ]
+}
